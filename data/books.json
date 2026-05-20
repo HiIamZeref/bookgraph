@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "1984",
+    "synopsis": "In a dystopian future, Winston Smith lives under the omnipresent surveillance of the Party and its leader Big Brother. Working at the Ministry of Truth, he rewrites historical records to match the Party's ever-changing version of events. When he begins a forbidden love affair and secretly joins what he believes is a resistance movement, he discovers the terrifying depths of totalitarian control.",
+    "year": 1949,
+    "pages": 328,
+    "authors": ["George Orwell"],
+    "genres": ["Dystopian Fiction", "Political Fiction", "Science Fiction"],
+    "concepts": ["totalitarianism", "surveillance", "propaganda", "censorship", "doublethink", "psychological manipulation", "political oppression", "loss of individuality", "historical revisionism", "resistance"]
+  },
+  {
+    "id": 2,
+    "title": "Brave New World",
+    "synopsis": "Set in a futuristic World State where citizens are engineered through artificial wombs and conditioned by hypnopaedia, the novel follows Bernard Marx, an Alpha-Plus who feels alienated from society's shallow hedonism. After bringing a 'Savage' from a Reservation to London, the clash between the engineered happiness of civilization and authentic human experience is laid bare.",
+    "year": 1932,
+    "pages": 311,
+    "authors": ["Aldous Huxley"],
+    "genres": ["Dystopian Fiction", "Science Fiction", "Satire"],
+    "concepts": ["social conditioning", "consumerism", "happiness vs freedom", "genetic engineering", "pharmaceutical control", "loss of individuality", "technology and dehumanization", "conformity", "alienation", "hedonism"]
+  },
+  {
+    "id": 3,
+    "title": "Dune",
+    "synopsis": "On the desert planet Arrakis, the only source of the most valuable substance in the universe—the spice melange—young Paul Atreides finds himself at the center of a vast conspiracy when his noble family is betrayed and destroyed. Forced to survive among the native Fremen, Paul discovers his own extraordinary destiny as he leads a revolution that will reshape the galaxy.",
+    "year": 1965,
+    "pages": 688,
+    "authors": ["Frank Herbert"],
+    "genres": ["Science Fiction", "Epic Fantasy", "Political Fiction"],
+    "concepts": ["ecology", "religion and messianism", "political power", "colonialism", "resource scarcity", "prescience", "feudalism", "survival", "chosen one narrative", "desert ecology"]
+  },
+  {
+    "id": 4,
+    "title": "The Lord of the Rings",
+    "synopsis": "The hobbit Frodo Baggins inherits the One Ring, a powerful artifact created by the Dark Lord Sauron to dominate all living beings. With a Fellowship of companions from different races, Frodo embarks on a perilous journey across Middle-earth to destroy the Ring in the fires of Mount Doom before Sauron can reclaim it and plunge the world into eternal darkness.",
+    "year": 1954,
+    "pages": 1178,
+    "authors": ["J.R.R. Tolkien"],
+    "genres": ["Fantasy", "Epic Fantasy", "Adventure"],
+    "concepts": ["good vs evil", "fellowship and friendship", "corruption of power", "heroism", "sacrifice", "mythology", "eucatastrophe", "industrialization vs nature", "mortality", "hope"]
+  },
+  {
+    "id": 5,
+    "title": "Foundation",
+    "synopsis": "Mathematician Hari Seldon uses psychohistory—a discipline combining history, sociology, and mathematical statistics—to predict the fall of the Galactic Empire and a subsequent 30,000-year dark age. To shorten this dark age to a single millennium, he establishes two Foundations at opposite ends of the galaxy, setting in motion a carefully calculated plan to preserve human knowledge.",
+    "year": 1951,
+    "pages": 244,
+    "authors": ["Isaac Asimov"],
+    "genres": ["Science Fiction", "Space Opera"],
+    "concepts": ["psychohistory", "civilization decline", "knowledge preservation", "determinism vs free will", "science and society", "galactic empire", "cyclic history", "mathematics", "planning and foresight", "encyclopedic knowledge"]
+  },
+  {
+    "id": 6,
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "synopsis": "Moments before Earth is demolished to make way for a hyperspace bypass, Arthur Dent is whisked off the planet by his alien friend Ford Prefect. Together they journey through the universe encountering the legendary spaceship Heart of Gold, the depressed android Marvin, and the revelation that the Answer to the Ultimate Question of Life, the Universe, and Everything is 42.",
+    "year": 1979,
+    "pages": 193,
+    "authors": ["Douglas Adams"],
+    "genres": ["Science Fiction", "Comedy", "Satire"],
+    "concepts": ["existentialism", "absurdism", "bureaucracy", "meaning of life", "technology and society", "cosmic insignificance", "satire", "improbability", "philosophical comedy", "entropy"]
+  },
+  {
+    "id": 7,
+    "title": "Neuromancer",
+    "synopsis": "Henry Case is a washed-up computer hacker who has been biochemically prevented from accessing the global computer matrix as punishment for stealing from his employers. When a mysterious employer named Wintermute offers to heal him in exchange for pulling off an impossible heist, Case is drawn into a world of artificial intelligence, corporate intrigue, and cybernetic enhancement.",
+    "year": 1984,
+    "pages": 271,
+    "authors": ["William Gibson"],
+    "genres": ["Science Fiction", "Cyberpunk"],
+    "concepts": ["cyberspace", "artificial intelligence", "corporate dystopia", "hacking", "post-humanism", "identity", "technology and body", "virtual reality", "information as power", "noir"]
+  },
+  {
+    "id": 8,
+    "title": "Do Androids Dream of Electric Sheep?",
+    "synopsis": "In a post-apocalyptic San Francisco following World War Terminus, bounty hunter Rick Deckard is tasked with 'retiring' six escaped Nexus-6 model androids. As he hunts them down, he grapples with profound questions about what defines humanity, the nature of empathy, and the moral implications of ending artificial life that may be indistinguishable from the real thing.",
+    "year": 1968,
+    "pages": 244,
+    "authors": ["Philip K. Dick"],
+    "genres": ["Science Fiction", "Dystopian Fiction"],
+    "concepts": ["humanity vs artificial life", "empathy", "identity", "post-apocalyptic society", "consumerism", "religion", "reality vs simulation", "moral philosophy", "environmental collapse", "what it means to be human"]
+  },
+  {
+    "id": 9,
+    "title": "The Name of the Wind",
+    "synopsis": "Told in frame narrative, this is the story of Kvothe, a legendary hero now living in anonymity as a humble innkeeper, recounting his life story to a scribe. From his childhood among traveling performers to his years at the University studying arcane arts, Kvothe's tale is one of poverty, brilliance, loss, and the dangerous pursuit of knowledge about the mysterious Chandrian.",
+    "year": 2007,
+    "pages": 662,
+    "authors": ["Patrick Rothfuss"],
+    "genres": ["Fantasy", "Epic Fantasy"],
+    "concepts": ["legend and myth", "knowledge and power", "music and art", "poverty and class", "loss and grief", "sympathy magic", "storytelling", "unreliable narrator", "fate and destiny", "arcane scholarship"]
+  },
+  {
+    "id": 10,
+    "title": "Ender's Game",
+    "synopsis": "Andrew 'Ender' Wiggin, a brilliant child, is recruited by Earth's military to attend Battle School—a space station where children train in zero-gravity war games to prepare humanity's defense against an alien invasion. Ender excels at every challenge, unaware that the line between training and actual war is far thinner than he realizes, leading to a moral revelation that haunts him.",
+    "year": 1985,
+    "pages": 226,
+    "authors": ["Orson Scott Card"],
+    "genres": ["Science Fiction", "Military Fiction"],
+    "concepts": ["child soldiers", "military ethics", "strategic genius", "isolation and loneliness", "moral responsibility", "xenophobia", "empathy", "manipulation", "war and its costs", "otherness"]
+  },
+  {
+    "id": 11,
+    "title": "The Left Hand of Darkness",
+    "synopsis": "Genly Ai, a human envoy from the galactic Ekumen, is sent to the planet Gethen whose inhabitants are ambisexual—neither male nor female except during a monthly period of fertility. As he navigates complex political intrigue to convince Gethen to join the Ekumen, his journey across a frozen continent with a disgraced politician forces both to confront their deepest assumptions about gender, loyalty, and humanity.",
+    "year": 1969,
+    "pages": 286,
+    "authors": ["Ursula K. Le Guin"],
+    "genres": ["Science Fiction", "Anthropological Fiction"],
+    "concepts": ["gender and sexuality", "cultural anthropology", "political intrigue", "loyalty and betrayal", "alien cultures", "climate and survival", "communication", "otherness", "social structures", "duality"]
+  },
+  {
+    "id": 12,
+    "title": "A Song of Ice and Fire: A Game of Thrones",
+    "synopsis": "In the Seven Kingdoms of Westeros, noble houses compete for control of the Iron Throne following the death of King Robert Baratheon. As Lord Eddard Stark is drawn into the dangerous politics of King's Landing, multiple claimants emerge for power, an ancient threat awakens beyond the northern Wall, and the exiled princess Daenerys Targaryen seeks to reclaim her family's throne from across the sea.",
+    "year": 1996,
+    "pages": 694,
+    "authors": ["George R.R. Martin"],
+    "genres": ["Fantasy", "Epic Fantasy", "Political Fiction"],
+    "concepts": ["political intrigue", "power and corruption", "honor and consequence", "moral ambiguity", "war and its costs", "family loyalty", "betrayal", "medieval society", "duty vs desire", "subverted heroism"]
+  },
+  {
+    "id": 13,
+    "title": "Snow Crash",
+    "synopsis": "In a near-future America fragmented into corporate city-states, Hiro Protagonist is a pizza delivery driver and part-time hacker who discovers Snow Crash—a computer virus that also functions as a mind-destroying drug in the virtual Metaverse. As he investigates its origins across both digital and physical worlds, he uncovers a conspiracy rooted in ancient Sumerian linguistics and neurolinguistic hacking.",
+    "year": 1992,
+    "pages": 440,
+    "authors": ["Neal Stephenson"],
+    "genres": ["Science Fiction", "Cyberpunk", "Satire"],
+    "concepts": ["virtual reality", "linguistic programming", "corporate feudalism", "information as virus", "privatization", "mythology and technology", "hacking", "memetics", "post-national identity", "neuroscience"]
+  },
+  {
+    "id": 14,
+    "title": "The Dispossessed",
+    "synopsis": "Shevek, a brilliant physicist from the anarchist moon Anarres, travels to the twin planet Urras—a world of capitalist abundance—in hopes of sharing his revolutionary theory of time and fostering communication between the two societies. The novel alternates between his difficult life on austere Anarres and his disillusionment on Urras, exploring the costs and promises of radically different social systems.",
+    "year": 1974,
+    "pages": 311,
+    "authors": ["Ursula K. Le Guin"],
+    "genres": ["Science Fiction", "Utopian Fiction", "Political Fiction"],
+    "concepts": ["anarchism", "utopia vs dystopia", "capitalism vs communalism", "scientific freedom", "time and simultaneity", "social structures", "alienation", "idealism and compromise", "communication", "individual vs collective"]
+  },
+  {
+    "id": 15,
+    "title": "Hyperion",
+    "synopsis": "Seven pilgrims travel to the distant world of Hyperion, home to the mysterious Time Tombs and the terrifying creature known as the Shrike, which moves backwards through time. Each pilgrim tells their own story on the journey, revealing how the Shrike has touched their lives, while the fate of humanity hangs in the balance as an interstellar war looms and the secrets of the Tombs remain unsolved.",
+    "year": 1989,
+    "pages": 482,
+    "authors": ["Dan Simmons"],
+    "genres": ["Science Fiction", "Space Opera"],
+    "concepts": ["time and paradox", "pilgrimage", "artificial intelligence", "sacrifice", "poetic structure", "far future humanity", "faith and religion", "interstellar conflict", "mystery", "literary allusions"]
+  }
+]
